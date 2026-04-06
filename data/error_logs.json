@@ -1,0 +1,2502 @@
+[
+  {
+    "@timestamp": "2026-03-20T18:24:12.613Z",
+    "data_stream": {
+      "type": "logs",
+      "dataset": "apm.error",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "error",
+      "event": "error"
+    },
+    "agent": {
+      "name": "nodejs",
+      "version": "4.5.1"
+    },
+    "observer": {
+      "type": "apm-server",
+      "version": "8.17.0"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production",
+      "language": {
+        "name": "javascript"
+      },
+      "runtime": {
+        "name": "node",
+        "version": "20.11.0"
+      }
+    },
+    "error": {
+      "id": "221c4e003f9931ee3af27f802dc5fd3d",
+      "grouping_key": "c4a8f2e6d1b93705f8c2d4a6b0e1f3c9",
+      "grouping_name": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations",
+      "culprit": "SearchAPI.fetchResults",
+      "exception": [
+        {
+          "message": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Please use a keyword field instead. Alternatively, set fielddata=true on [category] in order to load field data by uninverting the inverted index.",
+          "type": "ResponseError",
+          "handled": false,
+          "stacktrace": [
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "SearchAPI.fetchResults",
+              "lineno": 84,
+              "colno": 15,
+              "library_frame": false
+            },
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "buildAggregationQuery",
+              "lineno": 42,
+              "colno": 10,
+              "library_frame": false
+            },
+            {
+              "filename": "src/handlers/searchHandler.js",
+              "abs_path": "/app/src/handlers/searchHandler.js",
+              "function": "handleSearchRequest",
+              "lineno": 32,
+              "colno": 12,
+              "library_frame": false
+            },
+            {
+              "filename": "node_modules/express/lib/router/layer.js",
+              "abs_path": "/app/node_modules/express/lib/router/layer.js",
+              "function": "Layer.handle [as handle_request]",
+              "lineno": 95,
+              "colno": 5,
+              "library_frame": true
+            },
+            {
+              "filename": "node_modules/express/lib/router/route.js",
+              "abs_path": "/app/node_modules/express/lib/router/route.js",
+              "function": "Route.dispatch",
+              "lineno": 114,
+              "colno": 3,
+              "library_frame": true
+            }
+          ]
+        }
+      ]
+    },
+    "trace": {
+      "id": "baa1c6f1404b6eaf162a01dec28753f8"
+    },
+    "transaction": {
+      "id": "87e355b26210b784",
+      "name": "POST /api/search",
+      "type": "request",
+      "sampled": true
+    },
+    "http": {
+      "request": {
+        "method": "POST",
+        "headers": {
+          "user-agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1"
+        }
+      },
+      "response": {
+        "status_code": 500
+      }
+    },
+    "url": {
+      "full": "https://shop.example.com/api/search",
+      "path": "/api/search",
+      "domain": "shop.example.com",
+      "scheme": "https"
+    },
+    "host": {
+      "hostname": "search-api-7b4d6f-p3qr7",
+      "os": {
+        "platform": "linux"
+      }
+    },
+    "event": {
+      "outcome": "failure"
+    },
+    "ecs": {
+      "version": "8.11.0"
+    }
+  },
+  {
+    "@timestamp": "2026-03-21T12:09:29.676Z",
+    "data_stream": {
+      "type": "logs",
+      "dataset": "apm.error",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "error",
+      "event": "error"
+    },
+    "agent": {
+      "name": "nodejs",
+      "version": "4.5.1"
+    },
+    "observer": {
+      "type": "apm-server",
+      "version": "8.17.0"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production",
+      "language": {
+        "name": "javascript"
+      },
+      "runtime": {
+        "name": "node",
+        "version": "20.11.0"
+      }
+    },
+    "error": {
+      "id": "56bc09cb91215785d99773382dd301c8",
+      "grouping_key": "c4a8f2e6d1b93705f8c2d4a6b0e1f3c9",
+      "grouping_name": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations",
+      "culprit": "SearchAPI.fetchResults",
+      "exception": [
+        {
+          "message": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Please use a keyword field instead. Alternatively, set fielddata=true on [category] in order to load field data by uninverting the inverted index.",
+          "type": "ResponseError",
+          "handled": false,
+          "stacktrace": [
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "SearchAPI.fetchResults",
+              "lineno": 84,
+              "colno": 15,
+              "library_frame": false
+            },
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "buildAggregationQuery",
+              "lineno": 42,
+              "colno": 10,
+              "library_frame": false
+            },
+            {
+              "filename": "src/handlers/searchHandler.js",
+              "abs_path": "/app/src/handlers/searchHandler.js",
+              "function": "handleSearchRequest",
+              "lineno": 32,
+              "colno": 12,
+              "library_frame": false
+            },
+            {
+              "filename": "node_modules/express/lib/router/layer.js",
+              "abs_path": "/app/node_modules/express/lib/router/layer.js",
+              "function": "Layer.handle [as handle_request]",
+              "lineno": 95,
+              "colno": 5,
+              "library_frame": true
+            },
+            {
+              "filename": "node_modules/express/lib/router/route.js",
+              "abs_path": "/app/node_modules/express/lib/router/route.js",
+              "function": "Route.dispatch",
+              "lineno": 114,
+              "colno": 3,
+              "library_frame": true
+            }
+          ]
+        }
+      ]
+    },
+    "trace": {
+      "id": "8759f153b7785728f2655b19153d3a3f"
+    },
+    "transaction": {
+      "id": "c643e653ad689cf8",
+      "name": "POST /api/search",
+      "type": "request",
+      "sampled": true
+    },
+    "http": {
+      "request": {
+        "method": "POST",
+        "headers": {
+          "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        }
+      },
+      "response": {
+        "status_code": 500
+      }
+    },
+    "url": {
+      "full": "https://shop.example.com/api/search",
+      "path": "/api/search",
+      "domain": "shop.example.com",
+      "scheme": "https"
+    },
+    "host": {
+      "hostname": "search-api-7b4d6f-m9tnp",
+      "os": {
+        "platform": "linux"
+      }
+    },
+    "event": {
+      "outcome": "failure"
+    },
+    "ecs": {
+      "version": "8.11.0"
+    }
+  },
+  {
+    "@timestamp": "2026-03-21T23:05:39.501Z",
+    "data_stream": {
+      "type": "logs",
+      "dataset": "apm.error",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "error",
+      "event": "error"
+    },
+    "agent": {
+      "name": "nodejs",
+      "version": "4.5.1"
+    },
+    "observer": {
+      "type": "apm-server",
+      "version": "8.17.0"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production",
+      "language": {
+        "name": "javascript"
+      },
+      "runtime": {
+        "name": "node",
+        "version": "20.11.0"
+      }
+    },
+    "error": {
+      "id": "9cfbba43b8e3c71f6bf08d62331057ca",
+      "grouping_key": "c4a8f2e6d1b93705f8c2d4a6b0e1f3c9",
+      "grouping_name": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations",
+      "culprit": "SearchAPI.fetchResults",
+      "exception": [
+        {
+          "message": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Please use a keyword field instead. Alternatively, set fielddata=true on [category] in order to load field data by uninverting the inverted index.",
+          "type": "ResponseError",
+          "handled": false,
+          "stacktrace": [
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "SearchAPI.fetchResults",
+              "lineno": 84,
+              "colno": 15,
+              "library_frame": false
+            },
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "buildAggregationQuery",
+              "lineno": 42,
+              "colno": 10,
+              "library_frame": false
+            },
+            {
+              "filename": "src/handlers/searchHandler.js",
+              "abs_path": "/app/src/handlers/searchHandler.js",
+              "function": "handleSearchRequest",
+              "lineno": 32,
+              "colno": 12,
+              "library_frame": false
+            },
+            {
+              "filename": "node_modules/express/lib/router/layer.js",
+              "abs_path": "/app/node_modules/express/lib/router/layer.js",
+              "function": "Layer.handle [as handle_request]",
+              "lineno": 95,
+              "colno": 5,
+              "library_frame": true
+            },
+            {
+              "filename": "node_modules/express/lib/router/route.js",
+              "abs_path": "/app/node_modules/express/lib/router/route.js",
+              "function": "Route.dispatch",
+              "lineno": 114,
+              "colno": 3,
+              "library_frame": true
+            }
+          ]
+        }
+      ]
+    },
+    "trace": {
+      "id": "e6e96d45cae8c077377925b396a1da2c"
+    },
+    "transaction": {
+      "id": "5fbd238ec9cf158d",
+      "name": "POST /api/search",
+      "type": "request",
+      "sampled": true
+    },
+    "http": {
+      "request": {
+        "method": "POST",
+        "headers": {
+          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:124.0) Gecko/20100101 Firefox/124.0"
+        }
+      },
+      "response": {
+        "status_code": 500
+      }
+    },
+    "url": {
+      "full": "https://shop.example.com/api/search",
+      "path": "/api/search",
+      "domain": "shop.example.com",
+      "scheme": "https"
+    },
+    "host": {
+      "hostname": "search-api-7b4d6f-p3qr7",
+      "os": {
+        "platform": "linux"
+      }
+    },
+    "event": {
+      "outcome": "failure"
+    },
+    "ecs": {
+      "version": "8.11.0"
+    }
+  },
+  {
+    "@timestamp": "2026-03-22T11:02:07.023Z",
+    "data_stream": {
+      "type": "logs",
+      "dataset": "apm.error",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "error",
+      "event": "error"
+    },
+    "agent": {
+      "name": "nodejs",
+      "version": "4.5.1"
+    },
+    "observer": {
+      "type": "apm-server",
+      "version": "8.17.0"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production",
+      "language": {
+        "name": "javascript"
+      },
+      "runtime": {
+        "name": "node",
+        "version": "20.11.0"
+      }
+    },
+    "error": {
+      "id": "d1d5c42faf11c1e779462a342bd2ed1c",
+      "grouping_key": "c4a8f2e6d1b93705f8c2d4a6b0e1f3c9",
+      "grouping_name": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations",
+      "culprit": "SearchAPI.fetchResults",
+      "exception": [
+        {
+          "message": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Please use a keyword field instead. Alternatively, set fielddata=true on [category] in order to load field data by uninverting the inverted index.",
+          "type": "ResponseError",
+          "handled": false,
+          "stacktrace": [
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "SearchAPI.fetchResults",
+              "lineno": 84,
+              "colno": 15,
+              "library_frame": false
+            },
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "buildAggregationQuery",
+              "lineno": 42,
+              "colno": 10,
+              "library_frame": false
+            },
+            {
+              "filename": "src/handlers/searchHandler.js",
+              "abs_path": "/app/src/handlers/searchHandler.js",
+              "function": "handleSearchRequest",
+              "lineno": 32,
+              "colno": 12,
+              "library_frame": false
+            },
+            {
+              "filename": "node_modules/express/lib/router/layer.js",
+              "abs_path": "/app/node_modules/express/lib/router/layer.js",
+              "function": "Layer.handle [as handle_request]",
+              "lineno": 95,
+              "colno": 5,
+              "library_frame": true
+            },
+            {
+              "filename": "node_modules/express/lib/router/route.js",
+              "abs_path": "/app/node_modules/express/lib/router/route.js",
+              "function": "Route.dispatch",
+              "lineno": 114,
+              "colno": 3,
+              "library_frame": true
+            }
+          ]
+        }
+      ]
+    },
+    "trace": {
+      "id": "6ce8571befca6c3a14c6e95e6b451936"
+    },
+    "transaction": {
+      "id": "16055583a1cbb723",
+      "name": "POST /api/search",
+      "type": "request",
+      "sampled": true
+    },
+    "http": {
+      "request": {
+        "method": "POST",
+        "headers": {
+          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        }
+      },
+      "response": {
+        "status_code": 500
+      }
+    },
+    "url": {
+      "full": "https://shop.example.com/api/search",
+      "path": "/api/search",
+      "domain": "shop.example.com",
+      "scheme": "https"
+    },
+    "host": {
+      "hostname": "search-api-7b4d6f-m9tnp",
+      "os": {
+        "platform": "linux"
+      }
+    },
+    "event": {
+      "outcome": "failure"
+    },
+    "ecs": {
+      "version": "8.11.0"
+    }
+  },
+  {
+    "@timestamp": "2026-03-22T16:25:02.275Z",
+    "data_stream": {
+      "type": "logs",
+      "dataset": "apm.error",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "error",
+      "event": "error"
+    },
+    "agent": {
+      "name": "nodejs",
+      "version": "4.5.1"
+    },
+    "observer": {
+      "type": "apm-server",
+      "version": "8.17.0"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production",
+      "language": {
+        "name": "javascript"
+      },
+      "runtime": {
+        "name": "node",
+        "version": "20.11.0"
+      }
+    },
+    "error": {
+      "id": "3429e79c6cda4ccb01f35efe8ed5f036",
+      "grouping_key": "c4a8f2e6d1b93705f8c2d4a6b0e1f3c9",
+      "grouping_name": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations",
+      "culprit": "SearchAPI.fetchResults",
+      "exception": [
+        {
+          "message": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Please use a keyword field instead. Alternatively, set fielddata=true on [category] in order to load field data by uninverting the inverted index.",
+          "type": "ResponseError",
+          "handled": false,
+          "stacktrace": [
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "SearchAPI.fetchResults",
+              "lineno": 84,
+              "colno": 15,
+              "library_frame": false
+            },
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "buildAggregationQuery",
+              "lineno": 42,
+              "colno": 10,
+              "library_frame": false
+            },
+            {
+              "filename": "src/handlers/searchHandler.js",
+              "abs_path": "/app/src/handlers/searchHandler.js",
+              "function": "handleSearchRequest",
+              "lineno": 32,
+              "colno": 12,
+              "library_frame": false
+            },
+            {
+              "filename": "node_modules/express/lib/router/layer.js",
+              "abs_path": "/app/node_modules/express/lib/router/layer.js",
+              "function": "Layer.handle [as handle_request]",
+              "lineno": 95,
+              "colno": 5,
+              "library_frame": true
+            },
+            {
+              "filename": "node_modules/express/lib/router/route.js",
+              "abs_path": "/app/node_modules/express/lib/router/route.js",
+              "function": "Route.dispatch",
+              "lineno": 114,
+              "colno": 3,
+              "library_frame": true
+            }
+          ]
+        }
+      ]
+    },
+    "trace": {
+      "id": "88c88ad1eee1f220fd5475125ccedc77"
+    },
+    "transaction": {
+      "id": "764b501814b062ae",
+      "name": "POST /api/search",
+      "type": "request",
+      "sampled": true
+    },
+    "http": {
+      "request": {
+        "method": "POST",
+        "headers": {
+          "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Safari/605.1.15"
+        }
+      },
+      "response": {
+        "status_code": 500
+      }
+    },
+    "url": {
+      "full": "https://shop.example.com/api/search",
+      "path": "/api/search",
+      "domain": "shop.example.com",
+      "scheme": "https"
+    },
+    "host": {
+      "hostname": "search-api-7b4d6f-xk2rm",
+      "os": {
+        "platform": "linux"
+      }
+    },
+    "event": {
+      "outcome": "failure"
+    },
+    "ecs": {
+      "version": "8.11.0"
+    }
+  },
+  {
+    "@timestamp": "2026-03-22T20:03:22.132Z",
+    "data_stream": {
+      "type": "logs",
+      "dataset": "apm.error",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "error",
+      "event": "error"
+    },
+    "agent": {
+      "name": "nodejs",
+      "version": "4.5.1"
+    },
+    "observer": {
+      "type": "apm-server",
+      "version": "8.17.0"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production",
+      "language": {
+        "name": "javascript"
+      },
+      "runtime": {
+        "name": "node",
+        "version": "20.11.0"
+      }
+    },
+    "error": {
+      "id": "b713b4c7ebb7344df3d2273a37403227",
+      "grouping_key": "c4a8f2e6d1b93705f8c2d4a6b0e1f3c9",
+      "grouping_name": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations",
+      "culprit": "SearchAPI.fetchResults",
+      "exception": [
+        {
+          "message": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Please use a keyword field instead. Alternatively, set fielddata=true on [category] in order to load field data by uninverting the inverted index.",
+          "type": "ResponseError",
+          "handled": false,
+          "stacktrace": [
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "SearchAPI.fetchResults",
+              "lineno": 84,
+              "colno": 15,
+              "library_frame": false
+            },
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "buildAggregationQuery",
+              "lineno": 42,
+              "colno": 10,
+              "library_frame": false
+            },
+            {
+              "filename": "src/handlers/searchHandler.js",
+              "abs_path": "/app/src/handlers/searchHandler.js",
+              "function": "handleSearchRequest",
+              "lineno": 32,
+              "colno": 12,
+              "library_frame": false
+            },
+            {
+              "filename": "node_modules/express/lib/router/layer.js",
+              "abs_path": "/app/node_modules/express/lib/router/layer.js",
+              "function": "Layer.handle [as handle_request]",
+              "lineno": 95,
+              "colno": 5,
+              "library_frame": true
+            },
+            {
+              "filename": "node_modules/express/lib/router/route.js",
+              "abs_path": "/app/node_modules/express/lib/router/route.js",
+              "function": "Route.dispatch",
+              "lineno": 114,
+              "colno": 3,
+              "library_frame": true
+            }
+          ]
+        }
+      ]
+    },
+    "trace": {
+      "id": "71143591cab5f7c4bf5cb443292af8f3"
+    },
+    "transaction": {
+      "id": "ecc2c55e986d4842",
+      "name": "POST /api/search",
+      "type": "request",
+      "sampled": true
+    },
+    "http": {
+      "request": {
+        "method": "POST",
+        "headers": {
+          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        }
+      },
+      "response": {
+        "status_code": 500
+      }
+    },
+    "url": {
+      "full": "https://shop.example.com/api/search",
+      "path": "/api/search",
+      "domain": "shop.example.com",
+      "scheme": "https"
+    },
+    "host": {
+      "hostname": "search-api-7b4d6f-p3qr7",
+      "os": {
+        "platform": "linux"
+      }
+    },
+    "event": {
+      "outcome": "failure"
+    },
+    "ecs": {
+      "version": "8.11.0"
+    }
+  },
+  {
+    "@timestamp": "2026-03-23T06:24:21.139Z",
+    "data_stream": {
+      "type": "logs",
+      "dataset": "apm.error",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "error",
+      "event": "error"
+    },
+    "agent": {
+      "name": "nodejs",
+      "version": "4.5.1"
+    },
+    "observer": {
+      "type": "apm-server",
+      "version": "8.17.0"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production",
+      "language": {
+        "name": "javascript"
+      },
+      "runtime": {
+        "name": "node",
+        "version": "20.11.0"
+      }
+    },
+    "error": {
+      "id": "e66471833367433467c3b9fe85fdadc4",
+      "grouping_key": "c4a8f2e6d1b93705f8c2d4a6b0e1f3c9",
+      "grouping_name": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations",
+      "culprit": "SearchAPI.fetchResults",
+      "exception": [
+        {
+          "message": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Please use a keyword field instead. Alternatively, set fielddata=true on [category] in order to load field data by uninverting the inverted index.",
+          "type": "ResponseError",
+          "handled": false,
+          "stacktrace": [
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "SearchAPI.fetchResults",
+              "lineno": 84,
+              "colno": 15,
+              "library_frame": false
+            },
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "buildAggregationQuery",
+              "lineno": 42,
+              "colno": 10,
+              "library_frame": false
+            },
+            {
+              "filename": "src/handlers/searchHandler.js",
+              "abs_path": "/app/src/handlers/searchHandler.js",
+              "function": "handleSearchRequest",
+              "lineno": 32,
+              "colno": 12,
+              "library_frame": false
+            },
+            {
+              "filename": "node_modules/express/lib/router/layer.js",
+              "abs_path": "/app/node_modules/express/lib/router/layer.js",
+              "function": "Layer.handle [as handle_request]",
+              "lineno": 95,
+              "colno": 5,
+              "library_frame": true
+            },
+            {
+              "filename": "node_modules/express/lib/router/route.js",
+              "abs_path": "/app/node_modules/express/lib/router/route.js",
+              "function": "Route.dispatch",
+              "lineno": 114,
+              "colno": 3,
+              "library_frame": true
+            }
+          ]
+        }
+      ]
+    },
+    "trace": {
+      "id": "a3f3760f0e2eb028f94cf6b0c986fa9f"
+    },
+    "transaction": {
+      "id": "7166a9f536209dbc",
+      "name": "POST /api/search",
+      "type": "request",
+      "sampled": true
+    },
+    "http": {
+      "request": {
+        "method": "POST",
+        "headers": {
+          "user-agent": "Mozilla/5.0 (X11; Linux x86_64; rv:124.0) Gecko/20100101 Firefox/124.0"
+        }
+      },
+      "response": {
+        "status_code": 500
+      }
+    },
+    "url": {
+      "full": "https://shop.example.com/api/search",
+      "path": "/api/search",
+      "domain": "shop.example.com",
+      "scheme": "https"
+    },
+    "host": {
+      "hostname": "search-api-7b4d6f-p3qr7",
+      "os": {
+        "platform": "linux"
+      }
+    },
+    "event": {
+      "outcome": "failure"
+    },
+    "ecs": {
+      "version": "8.11.0"
+    }
+  },
+  {
+    "@timestamp": "2026-03-23T06:37:53.048Z",
+    "data_stream": {
+      "type": "logs",
+      "dataset": "apm.error",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "error",
+      "event": "error"
+    },
+    "agent": {
+      "name": "nodejs",
+      "version": "4.5.1"
+    },
+    "observer": {
+      "type": "apm-server",
+      "version": "8.17.0"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production",
+      "language": {
+        "name": "javascript"
+      },
+      "runtime": {
+        "name": "node",
+        "version": "20.11.0"
+      }
+    },
+    "error": {
+      "id": "662b78f5608162c33760e39956622305",
+      "grouping_key": "c4a8f2e6d1b93705f8c2d4a6b0e1f3c9",
+      "grouping_name": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations",
+      "culprit": "SearchAPI.fetchResults",
+      "exception": [
+        {
+          "message": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Please use a keyword field instead. Alternatively, set fielddata=true on [category] in order to load field data by uninverting the inverted index.",
+          "type": "ResponseError",
+          "handled": false,
+          "stacktrace": [
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "SearchAPI.fetchResults",
+              "lineno": 84,
+              "colno": 15,
+              "library_frame": false
+            },
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "buildAggregationQuery",
+              "lineno": 42,
+              "colno": 10,
+              "library_frame": false
+            },
+            {
+              "filename": "src/handlers/searchHandler.js",
+              "abs_path": "/app/src/handlers/searchHandler.js",
+              "function": "handleSearchRequest",
+              "lineno": 32,
+              "colno": 12,
+              "library_frame": false
+            },
+            {
+              "filename": "node_modules/express/lib/router/layer.js",
+              "abs_path": "/app/node_modules/express/lib/router/layer.js",
+              "function": "Layer.handle [as handle_request]",
+              "lineno": 95,
+              "colno": 5,
+              "library_frame": true
+            },
+            {
+              "filename": "node_modules/express/lib/router/route.js",
+              "abs_path": "/app/node_modules/express/lib/router/route.js",
+              "function": "Route.dispatch",
+              "lineno": 114,
+              "colno": 3,
+              "library_frame": true
+            }
+          ]
+        }
+      ]
+    },
+    "trace": {
+      "id": "663fbdfbcff79c40d286a6a75635823a"
+    },
+    "transaction": {
+      "id": "6a002d6562ccf670",
+      "name": "POST /api/search",
+      "type": "request",
+      "sampled": true
+    },
+    "http": {
+      "request": {
+        "method": "POST",
+        "headers": {
+          "user-agent": "Mozilla/5.0 (X11; Linux x86_64; rv:124.0) Gecko/20100101 Firefox/124.0"
+        }
+      },
+      "response": {
+        "status_code": 500
+      }
+    },
+    "url": {
+      "full": "https://shop.example.com/api/search",
+      "path": "/api/search",
+      "domain": "shop.example.com",
+      "scheme": "https"
+    },
+    "host": {
+      "hostname": "search-api-7b4d6f-p3qr7",
+      "os": {
+        "platform": "linux"
+      }
+    },
+    "event": {
+      "outcome": "failure"
+    },
+    "ecs": {
+      "version": "8.11.0"
+    }
+  },
+  {
+    "@timestamp": "2026-03-23T10:38:26.127Z",
+    "data_stream": {
+      "type": "logs",
+      "dataset": "apm.error",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "error",
+      "event": "error"
+    },
+    "agent": {
+      "name": "nodejs",
+      "version": "4.5.1"
+    },
+    "observer": {
+      "type": "apm-server",
+      "version": "8.17.0"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production",
+      "language": {
+        "name": "javascript"
+      },
+      "runtime": {
+        "name": "node",
+        "version": "20.11.0"
+      }
+    },
+    "error": {
+      "id": "4bc4f0a024c70f481e64176618b3205e",
+      "grouping_key": "c4a8f2e6d1b93705f8c2d4a6b0e1f3c9",
+      "grouping_name": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations",
+      "culprit": "SearchAPI.fetchResults",
+      "exception": [
+        {
+          "message": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Please use a keyword field instead. Alternatively, set fielddata=true on [category] in order to load field data by uninverting the inverted index.",
+          "type": "ResponseError",
+          "handled": false,
+          "stacktrace": [
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "SearchAPI.fetchResults",
+              "lineno": 84,
+              "colno": 15,
+              "library_frame": false
+            },
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "buildAggregationQuery",
+              "lineno": 42,
+              "colno": 10,
+              "library_frame": false
+            },
+            {
+              "filename": "src/handlers/searchHandler.js",
+              "abs_path": "/app/src/handlers/searchHandler.js",
+              "function": "handleSearchRequest",
+              "lineno": 32,
+              "colno": 12,
+              "library_frame": false
+            },
+            {
+              "filename": "node_modules/express/lib/router/layer.js",
+              "abs_path": "/app/node_modules/express/lib/router/layer.js",
+              "function": "Layer.handle [as handle_request]",
+              "lineno": 95,
+              "colno": 5,
+              "library_frame": true
+            },
+            {
+              "filename": "node_modules/express/lib/router/route.js",
+              "abs_path": "/app/node_modules/express/lib/router/route.js",
+              "function": "Route.dispatch",
+              "lineno": 114,
+              "colno": 3,
+              "library_frame": true
+            }
+          ]
+        }
+      ]
+    },
+    "trace": {
+      "id": "68ed8a232d7a2d12fdba24d02c941da5"
+    },
+    "transaction": {
+      "id": "ec9409ff25403cfd",
+      "name": "POST /api/search",
+      "type": "request",
+      "sampled": true
+    },
+    "http": {
+      "request": {
+        "method": "POST",
+        "headers": {
+          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        }
+      },
+      "response": {
+        "status_code": 500
+      }
+    },
+    "url": {
+      "full": "https://shop.example.com/api/search",
+      "path": "/api/search",
+      "domain": "shop.example.com",
+      "scheme": "https"
+    },
+    "host": {
+      "hostname": "search-api-7b4d6f-p3qr7",
+      "os": {
+        "platform": "linux"
+      }
+    },
+    "event": {
+      "outcome": "failure"
+    },
+    "ecs": {
+      "version": "8.11.0"
+    }
+  },
+  {
+    "@timestamp": "2026-03-23T16:49:31.817Z",
+    "data_stream": {
+      "type": "logs",
+      "dataset": "apm.error",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "error",
+      "event": "error"
+    },
+    "agent": {
+      "name": "nodejs",
+      "version": "4.5.1"
+    },
+    "observer": {
+      "type": "apm-server",
+      "version": "8.17.0"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production",
+      "language": {
+        "name": "javascript"
+      },
+      "runtime": {
+        "name": "node",
+        "version": "20.11.0"
+      }
+    },
+    "error": {
+      "id": "1e01b04f41f1fc30d89bacfa3be14460",
+      "grouping_key": "c4a8f2e6d1b93705f8c2d4a6b0e1f3c9",
+      "grouping_name": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations",
+      "culprit": "SearchAPI.fetchResults",
+      "exception": [
+        {
+          "message": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Please use a keyword field instead. Alternatively, set fielddata=true on [category] in order to load field data by uninverting the inverted index.",
+          "type": "ResponseError",
+          "handled": false,
+          "stacktrace": [
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "SearchAPI.fetchResults",
+              "lineno": 84,
+              "colno": 15,
+              "library_frame": false
+            },
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "buildAggregationQuery",
+              "lineno": 42,
+              "colno": 10,
+              "library_frame": false
+            },
+            {
+              "filename": "src/handlers/searchHandler.js",
+              "abs_path": "/app/src/handlers/searchHandler.js",
+              "function": "handleSearchRequest",
+              "lineno": 32,
+              "colno": 12,
+              "library_frame": false
+            },
+            {
+              "filename": "node_modules/express/lib/router/layer.js",
+              "abs_path": "/app/node_modules/express/lib/router/layer.js",
+              "function": "Layer.handle [as handle_request]",
+              "lineno": 95,
+              "colno": 5,
+              "library_frame": true
+            },
+            {
+              "filename": "node_modules/express/lib/router/route.js",
+              "abs_path": "/app/node_modules/express/lib/router/route.js",
+              "function": "Route.dispatch",
+              "lineno": 114,
+              "colno": 3,
+              "library_frame": true
+            }
+          ]
+        }
+      ]
+    },
+    "trace": {
+      "id": "2f9a8bcb5c988a90d2856dcbdb9d1cca"
+    },
+    "transaction": {
+      "id": "12881d4eada6af53",
+      "name": "POST /api/search",
+      "type": "request",
+      "sampled": true
+    },
+    "http": {
+      "request": {
+        "method": "POST",
+        "headers": {
+          "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Safari/605.1.15"
+        }
+      },
+      "response": {
+        "status_code": 500
+      }
+    },
+    "url": {
+      "full": "https://shop.example.com/api/search",
+      "path": "/api/search",
+      "domain": "shop.example.com",
+      "scheme": "https"
+    },
+    "host": {
+      "hostname": "search-api-7b4d6f-m9tnp",
+      "os": {
+        "platform": "linux"
+      }
+    },
+    "event": {
+      "outcome": "failure"
+    },
+    "ecs": {
+      "version": "8.11.0"
+    }
+  },
+  {
+    "@timestamp": "2026-03-23T18:52:48.129Z",
+    "data_stream": {
+      "type": "logs",
+      "dataset": "apm.error",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "error",
+      "event": "error"
+    },
+    "agent": {
+      "name": "nodejs",
+      "version": "4.5.1"
+    },
+    "observer": {
+      "type": "apm-server",
+      "version": "8.17.0"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production",
+      "language": {
+        "name": "javascript"
+      },
+      "runtime": {
+        "name": "node",
+        "version": "20.11.0"
+      }
+    },
+    "error": {
+      "id": "79e48824b1eb72c8f0fc795a5a9331f6",
+      "grouping_key": "c4a8f2e6d1b93705f8c2d4a6b0e1f3c9",
+      "grouping_name": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations",
+      "culprit": "SearchAPI.fetchResults",
+      "exception": [
+        {
+          "message": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Please use a keyword field instead. Alternatively, set fielddata=true on [category] in order to load field data by uninverting the inverted index.",
+          "type": "ResponseError",
+          "handled": false,
+          "stacktrace": [
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "SearchAPI.fetchResults",
+              "lineno": 84,
+              "colno": 15,
+              "library_frame": false
+            },
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "buildAggregationQuery",
+              "lineno": 42,
+              "colno": 10,
+              "library_frame": false
+            },
+            {
+              "filename": "src/handlers/searchHandler.js",
+              "abs_path": "/app/src/handlers/searchHandler.js",
+              "function": "handleSearchRequest",
+              "lineno": 32,
+              "colno": 12,
+              "library_frame": false
+            },
+            {
+              "filename": "node_modules/express/lib/router/layer.js",
+              "abs_path": "/app/node_modules/express/lib/router/layer.js",
+              "function": "Layer.handle [as handle_request]",
+              "lineno": 95,
+              "colno": 5,
+              "library_frame": true
+            },
+            {
+              "filename": "node_modules/express/lib/router/route.js",
+              "abs_path": "/app/node_modules/express/lib/router/route.js",
+              "function": "Route.dispatch",
+              "lineno": 114,
+              "colno": 3,
+              "library_frame": true
+            }
+          ]
+        }
+      ]
+    },
+    "trace": {
+      "id": "bd11e14f21846d9e0e4a1175ec154269"
+    },
+    "transaction": {
+      "id": "b7e6ace5dd2a7afe",
+      "name": "POST /api/search",
+      "type": "request",
+      "sampled": true
+    },
+    "http": {
+      "request": {
+        "method": "POST",
+        "headers": {
+          "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Safari/605.1.15"
+        }
+      },
+      "response": {
+        "status_code": 500
+      }
+    },
+    "url": {
+      "full": "https://shop.example.com/api/search",
+      "path": "/api/search",
+      "domain": "shop.example.com",
+      "scheme": "https"
+    },
+    "host": {
+      "hostname": "search-api-7b4d6f-p3qr7",
+      "os": {
+        "platform": "linux"
+      }
+    },
+    "event": {
+      "outcome": "failure"
+    },
+    "ecs": {
+      "version": "8.11.0"
+    }
+  },
+  {
+    "@timestamp": "2026-03-24T08:11:56.038Z",
+    "data_stream": {
+      "type": "logs",
+      "dataset": "apm.error",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "error",
+      "event": "error"
+    },
+    "agent": {
+      "name": "nodejs",
+      "version": "4.5.1"
+    },
+    "observer": {
+      "type": "apm-server",
+      "version": "8.17.0"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production",
+      "language": {
+        "name": "javascript"
+      },
+      "runtime": {
+        "name": "node",
+        "version": "20.11.0"
+      }
+    },
+    "error": {
+      "id": "db6d9f3eb8beb5e25f7ca3c8ec4c1908",
+      "grouping_key": "c4a8f2e6d1b93705f8c2d4a6b0e1f3c9",
+      "grouping_name": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations",
+      "culprit": "SearchAPI.fetchResults",
+      "exception": [
+        {
+          "message": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Please use a keyword field instead. Alternatively, set fielddata=true on [category] in order to load field data by uninverting the inverted index.",
+          "type": "ResponseError",
+          "handled": false,
+          "stacktrace": [
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "SearchAPI.fetchResults",
+              "lineno": 84,
+              "colno": 15,
+              "library_frame": false
+            },
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "buildAggregationQuery",
+              "lineno": 42,
+              "colno": 10,
+              "library_frame": false
+            },
+            {
+              "filename": "src/handlers/searchHandler.js",
+              "abs_path": "/app/src/handlers/searchHandler.js",
+              "function": "handleSearchRequest",
+              "lineno": 32,
+              "colno": 12,
+              "library_frame": false
+            },
+            {
+              "filename": "node_modules/express/lib/router/layer.js",
+              "abs_path": "/app/node_modules/express/lib/router/layer.js",
+              "function": "Layer.handle [as handle_request]",
+              "lineno": 95,
+              "colno": 5,
+              "library_frame": true
+            },
+            {
+              "filename": "node_modules/express/lib/router/route.js",
+              "abs_path": "/app/node_modules/express/lib/router/route.js",
+              "function": "Route.dispatch",
+              "lineno": 114,
+              "colno": 3,
+              "library_frame": true
+            }
+          ]
+        }
+      ]
+    },
+    "trace": {
+      "id": "3aef078671a8441cc55490dd660954fe"
+    },
+    "transaction": {
+      "id": "da845a334fb923ce",
+      "name": "POST /api/search",
+      "type": "request",
+      "sampled": true
+    },
+    "http": {
+      "request": {
+        "method": "POST",
+        "headers": {
+          "user-agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1"
+        }
+      },
+      "response": {
+        "status_code": 500
+      }
+    },
+    "url": {
+      "full": "https://shop.example.com/api/search",
+      "path": "/api/search",
+      "domain": "shop.example.com",
+      "scheme": "https"
+    },
+    "host": {
+      "hostname": "search-api-7b4d6f-xk2rm",
+      "os": {
+        "platform": "linux"
+      }
+    },
+    "event": {
+      "outcome": "failure"
+    },
+    "ecs": {
+      "version": "8.11.0"
+    }
+  },
+  {
+    "@timestamp": "2026-03-24T08:56:28.431Z",
+    "data_stream": {
+      "type": "logs",
+      "dataset": "apm.error",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "error",
+      "event": "error"
+    },
+    "agent": {
+      "name": "nodejs",
+      "version": "4.5.1"
+    },
+    "observer": {
+      "type": "apm-server",
+      "version": "8.17.0"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production",
+      "language": {
+        "name": "javascript"
+      },
+      "runtime": {
+        "name": "node",
+        "version": "20.11.0"
+      }
+    },
+    "error": {
+      "id": "11d6540941972530e85c3b23f6bc0847",
+      "grouping_key": "c4a8f2e6d1b93705f8c2d4a6b0e1f3c9",
+      "grouping_name": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations",
+      "culprit": "SearchAPI.fetchResults",
+      "exception": [
+        {
+          "message": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Please use a keyword field instead. Alternatively, set fielddata=true on [category] in order to load field data by uninverting the inverted index.",
+          "type": "ResponseError",
+          "handled": false,
+          "stacktrace": [
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "SearchAPI.fetchResults",
+              "lineno": 84,
+              "colno": 15,
+              "library_frame": false
+            },
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "buildAggregationQuery",
+              "lineno": 42,
+              "colno": 10,
+              "library_frame": false
+            },
+            {
+              "filename": "src/handlers/searchHandler.js",
+              "abs_path": "/app/src/handlers/searchHandler.js",
+              "function": "handleSearchRequest",
+              "lineno": 32,
+              "colno": 12,
+              "library_frame": false
+            },
+            {
+              "filename": "node_modules/express/lib/router/layer.js",
+              "abs_path": "/app/node_modules/express/lib/router/layer.js",
+              "function": "Layer.handle [as handle_request]",
+              "lineno": 95,
+              "colno": 5,
+              "library_frame": true
+            },
+            {
+              "filename": "node_modules/express/lib/router/route.js",
+              "abs_path": "/app/node_modules/express/lib/router/route.js",
+              "function": "Route.dispatch",
+              "lineno": 114,
+              "colno": 3,
+              "library_frame": true
+            }
+          ]
+        }
+      ]
+    },
+    "trace": {
+      "id": "af4f905ae83ea1204b04000580ce7b57"
+    },
+    "transaction": {
+      "id": "52129007dfe55489",
+      "name": "POST /api/search",
+      "type": "request",
+      "sampled": true
+    },
+    "http": {
+      "request": {
+        "method": "POST",
+        "headers": {
+          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:124.0) Gecko/20100101 Firefox/124.0"
+        }
+      },
+      "response": {
+        "status_code": 500
+      }
+    },
+    "url": {
+      "full": "https://shop.example.com/api/search",
+      "path": "/api/search",
+      "domain": "shop.example.com",
+      "scheme": "https"
+    },
+    "host": {
+      "hostname": "search-api-7b4d6f-p3qr7",
+      "os": {
+        "platform": "linux"
+      }
+    },
+    "event": {
+      "outcome": "failure"
+    },
+    "ecs": {
+      "version": "8.11.0"
+    }
+  },
+  {
+    "@timestamp": "2026-03-24T10:59:57.262Z",
+    "data_stream": {
+      "type": "logs",
+      "dataset": "apm.error",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "error",
+      "event": "error"
+    },
+    "agent": {
+      "name": "nodejs",
+      "version": "4.5.1"
+    },
+    "observer": {
+      "type": "apm-server",
+      "version": "8.17.0"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production",
+      "language": {
+        "name": "javascript"
+      },
+      "runtime": {
+        "name": "node",
+        "version": "20.11.0"
+      }
+    },
+    "error": {
+      "id": "68ca03104a774418e1af27306e50e655",
+      "grouping_key": "c4a8f2e6d1b93705f8c2d4a6b0e1f3c9",
+      "grouping_name": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations",
+      "culprit": "SearchAPI.fetchResults",
+      "exception": [
+        {
+          "message": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Please use a keyword field instead. Alternatively, set fielddata=true on [category] in order to load field data by uninverting the inverted index.",
+          "type": "ResponseError",
+          "handled": false,
+          "stacktrace": [
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "SearchAPI.fetchResults",
+              "lineno": 84,
+              "colno": 15,
+              "library_frame": false
+            },
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "buildAggregationQuery",
+              "lineno": 42,
+              "colno": 10,
+              "library_frame": false
+            },
+            {
+              "filename": "src/handlers/searchHandler.js",
+              "abs_path": "/app/src/handlers/searchHandler.js",
+              "function": "handleSearchRequest",
+              "lineno": 32,
+              "colno": 12,
+              "library_frame": false
+            },
+            {
+              "filename": "node_modules/express/lib/router/layer.js",
+              "abs_path": "/app/node_modules/express/lib/router/layer.js",
+              "function": "Layer.handle [as handle_request]",
+              "lineno": 95,
+              "colno": 5,
+              "library_frame": true
+            },
+            {
+              "filename": "node_modules/express/lib/router/route.js",
+              "abs_path": "/app/node_modules/express/lib/router/route.js",
+              "function": "Route.dispatch",
+              "lineno": 114,
+              "colno": 3,
+              "library_frame": true
+            }
+          ]
+        }
+      ]
+    },
+    "trace": {
+      "id": "9c6abc0dd389addea880efe7f7d6534c"
+    },
+    "transaction": {
+      "id": "484436ab28cfbcc7",
+      "name": "POST /api/search",
+      "type": "request",
+      "sampled": true
+    },
+    "http": {
+      "request": {
+        "method": "POST",
+        "headers": {
+          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:124.0) Gecko/20100101 Firefox/124.0"
+        }
+      },
+      "response": {
+        "status_code": 500
+      }
+    },
+    "url": {
+      "full": "https://shop.example.com/api/search",
+      "path": "/api/search",
+      "domain": "shop.example.com",
+      "scheme": "https"
+    },
+    "host": {
+      "hostname": "search-api-7b4d6f-p3qr7",
+      "os": {
+        "platform": "linux"
+      }
+    },
+    "event": {
+      "outcome": "failure"
+    },
+    "ecs": {
+      "version": "8.11.0"
+    }
+  },
+  {
+    "@timestamp": "2026-03-24T11:50:40.267Z",
+    "data_stream": {
+      "type": "logs",
+      "dataset": "apm.error",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "error",
+      "event": "error"
+    },
+    "agent": {
+      "name": "nodejs",
+      "version": "4.5.1"
+    },
+    "observer": {
+      "type": "apm-server",
+      "version": "8.17.0"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production",
+      "language": {
+        "name": "javascript"
+      },
+      "runtime": {
+        "name": "node",
+        "version": "20.11.0"
+      }
+    },
+    "error": {
+      "id": "c0adb931be364e386aadaf4ca83c11d2",
+      "grouping_key": "c4a8f2e6d1b93705f8c2d4a6b0e1f3c9",
+      "grouping_name": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations",
+      "culprit": "SearchAPI.fetchResults",
+      "exception": [
+        {
+          "message": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Please use a keyword field instead. Alternatively, set fielddata=true on [category] in order to load field data by uninverting the inverted index.",
+          "type": "ResponseError",
+          "handled": false,
+          "stacktrace": [
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "SearchAPI.fetchResults",
+              "lineno": 84,
+              "colno": 15,
+              "library_frame": false
+            },
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "buildAggregationQuery",
+              "lineno": 42,
+              "colno": 10,
+              "library_frame": false
+            },
+            {
+              "filename": "src/handlers/searchHandler.js",
+              "abs_path": "/app/src/handlers/searchHandler.js",
+              "function": "handleSearchRequest",
+              "lineno": 32,
+              "colno": 12,
+              "library_frame": false
+            },
+            {
+              "filename": "node_modules/express/lib/router/layer.js",
+              "abs_path": "/app/node_modules/express/lib/router/layer.js",
+              "function": "Layer.handle [as handle_request]",
+              "lineno": 95,
+              "colno": 5,
+              "library_frame": true
+            },
+            {
+              "filename": "node_modules/express/lib/router/route.js",
+              "abs_path": "/app/node_modules/express/lib/router/route.js",
+              "function": "Route.dispatch",
+              "lineno": 114,
+              "colno": 3,
+              "library_frame": true
+            }
+          ]
+        }
+      ]
+    },
+    "trace": {
+      "id": "6882cca93b325271b4cd7587ddc4418e"
+    },
+    "transaction": {
+      "id": "dc9bce16dc4a1504",
+      "name": "POST /api/search",
+      "type": "request",
+      "sampled": true
+    },
+    "http": {
+      "request": {
+        "method": "POST",
+        "headers": {
+          "user-agent": "Mozilla/5.0 (X11; Linux x86_64; rv:124.0) Gecko/20100101 Firefox/124.0"
+        }
+      },
+      "response": {
+        "status_code": 500
+      }
+    },
+    "url": {
+      "full": "https://shop.example.com/api/search",
+      "path": "/api/search",
+      "domain": "shop.example.com",
+      "scheme": "https"
+    },
+    "host": {
+      "hostname": "search-api-7b4d6f-p3qr7",
+      "os": {
+        "platform": "linux"
+      }
+    },
+    "event": {
+      "outcome": "failure"
+    },
+    "ecs": {
+      "version": "8.11.0"
+    }
+  },
+  {
+    "@timestamp": "2026-03-24T15:06:55.704Z",
+    "data_stream": {
+      "type": "logs",
+      "dataset": "apm.error",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "error",
+      "event": "error"
+    },
+    "agent": {
+      "name": "nodejs",
+      "version": "4.5.1"
+    },
+    "observer": {
+      "type": "apm-server",
+      "version": "8.17.0"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production",
+      "language": {
+        "name": "javascript"
+      },
+      "runtime": {
+        "name": "node",
+        "version": "20.11.0"
+      }
+    },
+    "error": {
+      "id": "c395103137f66dd8505de7b2b8817318",
+      "grouping_key": "c4a8f2e6d1b93705f8c2d4a6b0e1f3c9",
+      "grouping_name": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations",
+      "culprit": "SearchAPI.fetchResults",
+      "exception": [
+        {
+          "message": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Please use a keyword field instead. Alternatively, set fielddata=true on [category] in order to load field data by uninverting the inverted index.",
+          "type": "ResponseError",
+          "handled": false,
+          "stacktrace": [
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "SearchAPI.fetchResults",
+              "lineno": 84,
+              "colno": 15,
+              "library_frame": false
+            },
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "buildAggregationQuery",
+              "lineno": 42,
+              "colno": 10,
+              "library_frame": false
+            },
+            {
+              "filename": "src/handlers/searchHandler.js",
+              "abs_path": "/app/src/handlers/searchHandler.js",
+              "function": "handleSearchRequest",
+              "lineno": 32,
+              "colno": 12,
+              "library_frame": false
+            },
+            {
+              "filename": "node_modules/express/lib/router/layer.js",
+              "abs_path": "/app/node_modules/express/lib/router/layer.js",
+              "function": "Layer.handle [as handle_request]",
+              "lineno": 95,
+              "colno": 5,
+              "library_frame": true
+            },
+            {
+              "filename": "node_modules/express/lib/router/route.js",
+              "abs_path": "/app/node_modules/express/lib/router/route.js",
+              "function": "Route.dispatch",
+              "lineno": 114,
+              "colno": 3,
+              "library_frame": true
+            }
+          ]
+        }
+      ]
+    },
+    "trace": {
+      "id": "b62c765dac9eb640b627e356cf2c92f7"
+    },
+    "transaction": {
+      "id": "6230a1f33fedb013",
+      "name": "POST /api/search",
+      "type": "request",
+      "sampled": true
+    },
+    "http": {
+      "request": {
+        "method": "POST",
+        "headers": {
+          "user-agent": "Mozilla/5.0 (X11; Linux x86_64; rv:124.0) Gecko/20100101 Firefox/124.0"
+        }
+      },
+      "response": {
+        "status_code": 500
+      }
+    },
+    "url": {
+      "full": "https://shop.example.com/api/search",
+      "path": "/api/search",
+      "domain": "shop.example.com",
+      "scheme": "https"
+    },
+    "host": {
+      "hostname": "search-api-7b4d6f-m9tnp",
+      "os": {
+        "platform": "linux"
+      }
+    },
+    "event": {
+      "outcome": "failure"
+    },
+    "ecs": {
+      "version": "8.11.0"
+    }
+  },
+  {
+    "@timestamp": "2026-03-24T15:12:47.021Z",
+    "data_stream": {
+      "type": "logs",
+      "dataset": "apm.error",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "error",
+      "event": "error"
+    },
+    "agent": {
+      "name": "nodejs",
+      "version": "4.5.1"
+    },
+    "observer": {
+      "type": "apm-server",
+      "version": "8.17.0"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production",
+      "language": {
+        "name": "javascript"
+      },
+      "runtime": {
+        "name": "node",
+        "version": "20.11.0"
+      }
+    },
+    "error": {
+      "id": "4eb86419ce6eb3d51aeb35afffe1c435",
+      "grouping_key": "c4a8f2e6d1b93705f8c2d4a6b0e1f3c9",
+      "grouping_name": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations",
+      "culprit": "SearchAPI.fetchResults",
+      "exception": [
+        {
+          "message": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Please use a keyword field instead. Alternatively, set fielddata=true on [category] in order to load field data by uninverting the inverted index.",
+          "type": "ResponseError",
+          "handled": false,
+          "stacktrace": [
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "SearchAPI.fetchResults",
+              "lineno": 84,
+              "colno": 15,
+              "library_frame": false
+            },
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "buildAggregationQuery",
+              "lineno": 42,
+              "colno": 10,
+              "library_frame": false
+            },
+            {
+              "filename": "src/handlers/searchHandler.js",
+              "abs_path": "/app/src/handlers/searchHandler.js",
+              "function": "handleSearchRequest",
+              "lineno": 32,
+              "colno": 12,
+              "library_frame": false
+            },
+            {
+              "filename": "node_modules/express/lib/router/layer.js",
+              "abs_path": "/app/node_modules/express/lib/router/layer.js",
+              "function": "Layer.handle [as handle_request]",
+              "lineno": 95,
+              "colno": 5,
+              "library_frame": true
+            },
+            {
+              "filename": "node_modules/express/lib/router/route.js",
+              "abs_path": "/app/node_modules/express/lib/router/route.js",
+              "function": "Route.dispatch",
+              "lineno": 114,
+              "colno": 3,
+              "library_frame": true
+            }
+          ]
+        }
+      ]
+    },
+    "trace": {
+      "id": "f60d226b082e9678949c5e371358a6db"
+    },
+    "transaction": {
+      "id": "6ab1a1cf0eed8d91",
+      "name": "POST /api/search",
+      "type": "request",
+      "sampled": true
+    },
+    "http": {
+      "request": {
+        "method": "POST",
+        "headers": {
+          "user-agent": "Mozilla/5.0 (X11; Linux x86_64; rv:124.0) Gecko/20100101 Firefox/124.0"
+        }
+      },
+      "response": {
+        "status_code": 500
+      }
+    },
+    "url": {
+      "full": "https://shop.example.com/api/search",
+      "path": "/api/search",
+      "domain": "shop.example.com",
+      "scheme": "https"
+    },
+    "host": {
+      "hostname": "search-api-7b4d6f-m9tnp",
+      "os": {
+        "platform": "linux"
+      }
+    },
+    "event": {
+      "outcome": "failure"
+    },
+    "ecs": {
+      "version": "8.11.0"
+    }
+  },
+  {
+    "@timestamp": "2026-03-24T18:00:07.513Z",
+    "data_stream": {
+      "type": "logs",
+      "dataset": "apm.error",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "error",
+      "event": "error"
+    },
+    "agent": {
+      "name": "nodejs",
+      "version": "4.5.1"
+    },
+    "observer": {
+      "type": "apm-server",
+      "version": "8.17.0"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production",
+      "language": {
+        "name": "javascript"
+      },
+      "runtime": {
+        "name": "node",
+        "version": "20.11.0"
+      }
+    },
+    "error": {
+      "id": "85a85ac80054b3fa33d6e7118820aa64",
+      "grouping_key": "c4a8f2e6d1b93705f8c2d4a6b0e1f3c9",
+      "grouping_name": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations",
+      "culprit": "SearchAPI.fetchResults",
+      "exception": [
+        {
+          "message": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Please use a keyword field instead. Alternatively, set fielddata=true on [category] in order to load field data by uninverting the inverted index.",
+          "type": "ResponseError",
+          "handled": false,
+          "stacktrace": [
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "SearchAPI.fetchResults",
+              "lineno": 84,
+              "colno": 15,
+              "library_frame": false
+            },
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "buildAggregationQuery",
+              "lineno": 42,
+              "colno": 10,
+              "library_frame": false
+            },
+            {
+              "filename": "src/handlers/searchHandler.js",
+              "abs_path": "/app/src/handlers/searchHandler.js",
+              "function": "handleSearchRequest",
+              "lineno": 32,
+              "colno": 12,
+              "library_frame": false
+            },
+            {
+              "filename": "node_modules/express/lib/router/layer.js",
+              "abs_path": "/app/node_modules/express/lib/router/layer.js",
+              "function": "Layer.handle [as handle_request]",
+              "lineno": 95,
+              "colno": 5,
+              "library_frame": true
+            },
+            {
+              "filename": "node_modules/express/lib/router/route.js",
+              "abs_path": "/app/node_modules/express/lib/router/route.js",
+              "function": "Route.dispatch",
+              "lineno": 114,
+              "colno": 3,
+              "library_frame": true
+            }
+          ]
+        }
+      ]
+    },
+    "trace": {
+      "id": "fa71dd05ac1be2faf32ccf7f4f7f3536"
+    },
+    "transaction": {
+      "id": "fd8e6af1bf5f191c",
+      "name": "POST /api/search",
+      "type": "request",
+      "sampled": true
+    },
+    "http": {
+      "request": {
+        "method": "POST",
+        "headers": {
+          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        }
+      },
+      "response": {
+        "status_code": 500
+      }
+    },
+    "url": {
+      "full": "https://shop.example.com/api/search",
+      "path": "/api/search",
+      "domain": "shop.example.com",
+      "scheme": "https"
+    },
+    "host": {
+      "hostname": "search-api-7b4d6f-p3qr7",
+      "os": {
+        "platform": "linux"
+      }
+    },
+    "event": {
+      "outcome": "failure"
+    },
+    "ecs": {
+      "version": "8.11.0"
+    }
+  },
+  {
+    "@timestamp": "2026-03-24T20:12:24.344Z",
+    "data_stream": {
+      "type": "logs",
+      "dataset": "apm.error",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "error",
+      "event": "error"
+    },
+    "agent": {
+      "name": "nodejs",
+      "version": "4.5.1"
+    },
+    "observer": {
+      "type": "apm-server",
+      "version": "8.17.0"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production",
+      "language": {
+        "name": "javascript"
+      },
+      "runtime": {
+        "name": "node",
+        "version": "20.11.0"
+      }
+    },
+    "error": {
+      "id": "011a8be7586afe5f3299a5c0e331f1f5",
+      "grouping_key": "c4a8f2e6d1b93705f8c2d4a6b0e1f3c9",
+      "grouping_name": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations",
+      "culprit": "SearchAPI.fetchResults",
+      "exception": [
+        {
+          "message": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Please use a keyword field instead. Alternatively, set fielddata=true on [category] in order to load field data by uninverting the inverted index.",
+          "type": "ResponseError",
+          "handled": false,
+          "stacktrace": [
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "SearchAPI.fetchResults",
+              "lineno": 84,
+              "colno": 15,
+              "library_frame": false
+            },
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "buildAggregationQuery",
+              "lineno": 42,
+              "colno": 10,
+              "library_frame": false
+            },
+            {
+              "filename": "src/handlers/searchHandler.js",
+              "abs_path": "/app/src/handlers/searchHandler.js",
+              "function": "handleSearchRequest",
+              "lineno": 32,
+              "colno": 12,
+              "library_frame": false
+            },
+            {
+              "filename": "node_modules/express/lib/router/layer.js",
+              "abs_path": "/app/node_modules/express/lib/router/layer.js",
+              "function": "Layer.handle [as handle_request]",
+              "lineno": 95,
+              "colno": 5,
+              "library_frame": true
+            },
+            {
+              "filename": "node_modules/express/lib/router/route.js",
+              "abs_path": "/app/node_modules/express/lib/router/route.js",
+              "function": "Route.dispatch",
+              "lineno": 114,
+              "colno": 3,
+              "library_frame": true
+            }
+          ]
+        }
+      ]
+    },
+    "trace": {
+      "id": "4b9f6b13b1c01a185af43b97aac487b5"
+    },
+    "transaction": {
+      "id": "d9b779e1f6f32359",
+      "name": "POST /api/search",
+      "type": "request",
+      "sampled": true
+    },
+    "http": {
+      "request": {
+        "method": "POST",
+        "headers": {
+          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        }
+      },
+      "response": {
+        "status_code": 500
+      }
+    },
+    "url": {
+      "full": "https://shop.example.com/api/search",
+      "path": "/api/search",
+      "domain": "shop.example.com",
+      "scheme": "https"
+    },
+    "host": {
+      "hostname": "search-api-7b4d6f-p3qr7",
+      "os": {
+        "platform": "linux"
+      }
+    },
+    "event": {
+      "outcome": "failure"
+    },
+    "ecs": {
+      "version": "8.11.0"
+    }
+  },
+  {
+    "@timestamp": "2026-03-24T20:59:13.270Z",
+    "data_stream": {
+      "type": "logs",
+      "dataset": "apm.error",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "error",
+      "event": "error"
+    },
+    "agent": {
+      "name": "nodejs",
+      "version": "4.5.1"
+    },
+    "observer": {
+      "type": "apm-server",
+      "version": "8.17.0"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production",
+      "language": {
+        "name": "javascript"
+      },
+      "runtime": {
+        "name": "node",
+        "version": "20.11.0"
+      }
+    },
+    "error": {
+      "id": "6ab5d7a9bd2a3847d9f8c57fbfa2bcd3",
+      "grouping_key": "c4a8f2e6d1b93705f8c2d4a6b0e1f3c9",
+      "grouping_name": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations",
+      "culprit": "SearchAPI.fetchResults",
+      "exception": [
+        {
+          "message": "illegal_argument_exception: Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Please use a keyword field instead. Alternatively, set fielddata=true on [category] in order to load field data by uninverting the inverted index.",
+          "type": "ResponseError",
+          "handled": false,
+          "stacktrace": [
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "SearchAPI.fetchResults",
+              "lineno": 84,
+              "colno": 15,
+              "library_frame": false
+            },
+            {
+              "filename": "src/api/searchAPI.js",
+              "abs_path": "/app/src/api/searchAPI.js",
+              "function": "buildAggregationQuery",
+              "lineno": 42,
+              "colno": 10,
+              "library_frame": false
+            },
+            {
+              "filename": "src/handlers/searchHandler.js",
+              "abs_path": "/app/src/handlers/searchHandler.js",
+              "function": "handleSearchRequest",
+              "lineno": 32,
+              "colno": 12,
+              "library_frame": false
+            },
+            {
+              "filename": "node_modules/express/lib/router/layer.js",
+              "abs_path": "/app/node_modules/express/lib/router/layer.js",
+              "function": "Layer.handle [as handle_request]",
+              "lineno": 95,
+              "colno": 5,
+              "library_frame": true
+            },
+            {
+              "filename": "node_modules/express/lib/router/route.js",
+              "abs_path": "/app/node_modules/express/lib/router/route.js",
+              "function": "Route.dispatch",
+              "lineno": 114,
+              "colno": 3,
+              "library_frame": true
+            }
+          ]
+        }
+      ]
+    },
+    "trace": {
+      "id": "a040024187f1a6ad8f749e3177d073cd"
+    },
+    "transaction": {
+      "id": "c49290279eab75cd",
+      "name": "POST /api/search",
+      "type": "request",
+      "sampled": true
+    },
+    "http": {
+      "request": {
+        "method": "POST",
+        "headers": {
+          "user-agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1"
+        }
+      },
+      "response": {
+        "status_code": 500
+      }
+    },
+    "url": {
+      "full": "https://shop.example.com/api/search",
+      "path": "/api/search",
+      "domain": "shop.example.com",
+      "scheme": "https"
+    },
+    "host": {
+      "hostname": "search-api-7b4d6f-p3qr7",
+      "os": {
+        "platform": "linux"
+      }
+    },
+    "event": {
+      "outcome": "failure"
+    },
+    "ecs": {
+      "version": "8.11.0"
+    }
+  }
+]

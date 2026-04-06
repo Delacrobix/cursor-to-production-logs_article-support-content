@@ -1,0 +1,7503 @@
+[
+  {
+    "@timestamp": "2026-03-15T00:15:12.859Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "9f0fda8d05379ff6",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 179892
+      }
+    },
+    "session": {
+      "id": "a97065e18e46d534"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Men's Accessories",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "121.0.6167.185",
+      "os": {
+        "name": "Linux"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-15T01:15:30.625Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "c4bbb7a9d98868dd",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 138182
+      }
+    },
+    "session": {
+      "id": "504867babf7b539b"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Women's Shoes",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Safari",
+      "version": "17.3",
+      "os": {
+        "name": "iOS"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-15T01:20:50.057Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "5bc440f14b1a269b",
+      "name": "Click - button.filter-price_range",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 296524
+      }
+    },
+    "session": {
+      "id": "0f9aea4b8acd4e10"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "price_range",
+      "filter_value": "75-100",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "121.0.6167.185",
+      "os": {
+        "name": "Linux"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-15T05:47:59.340Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "ee49f329c84a7b28",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 315856
+      }
+    },
+    "session": {
+      "id": "d9f195d014822f53"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Gnomehouse",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "124.0",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-15T05:50:19.609Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "d3016989bfbbb17f",
+      "name": "Click - button.filter-day_of_week",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 398428
+      }
+    },
+    "session": {
+      "id": "309d258c27a0c3d7"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "day_of_week",
+      "filter_value": "Monday",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Edge",
+      "version": "122.0.2365.80",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-15T06:17:35.134Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "49bc473fed7bf656",
+      "name": "Click - button.filter-price_range",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 329699
+      }
+    },
+    "session": {
+      "id": "118a9d292f923996"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "price_range",
+      "filter_value": "25-50",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Edge",
+      "version": "122.0.2365.80",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-15T09:38:19.360Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "93f277cc1a85910d",
+      "name": "Click - button.filter-price_range",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 366030
+      }
+    },
+    "session": {
+      "id": "c88a618efed4057d"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "price_range",
+      "filter_value": "0-25",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "121.0.6167.185",
+      "os": {
+        "name": "Linux"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-15T11:13:43.255Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "1a50aec3aabc25fa",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 285429
+      }
+    },
+    "session": {
+      "id": "dca02eecacdabacc"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Men's Clothing",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.100",
+      "os": {
+        "name": "Android"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-15T11:37:35.151Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "20a045026e068097",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 121930
+      }
+    },
+    "session": {
+      "id": "309d258c27a0c3d7"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Women's Clothing",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Safari",
+      "version": "17.3.1",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-15T13:28:44.608Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "4a8ff810784c2f29",
+      "name": "Click - button.filter-day_of_week",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 117112
+      }
+    },
+    "session": {
+      "id": "a97065e18e46d534"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "day_of_week",
+      "filter_value": "Sunday",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "123.0.1",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-15T14:39:36.102Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "89a2688b12c136e0",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 211754
+      }
+    },
+    "session": {
+      "id": "7a0ecfea958ca9ba"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Women's Clothing",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "123.0.1",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-15T16:59:51.551Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "b82c9074afd5dea5",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 488995
+      }
+    },
+    "session": {
+      "id": "1165e21098543881"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Tigress Enterprises",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "124.0",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-15T17:26:05.230Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "d7665cdafe049059",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 159486
+      }
+    },
+    "session": {
+      "id": "504867babf7b539b"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Men's Shoes",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.94",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-15T18:55:43.796Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "f93e08d5bea29dfe",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 125713
+      }
+    },
+    "session": {
+      "id": "0e8fa8e0284d82e5"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Men's Shoes",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Edge",
+      "version": "122.0.2365.80",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-15T19:59:42.849Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "44777442b18753e6",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 115179
+      }
+    },
+    "session": {
+      "id": "bb026576f512c4c3"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Pyramidustries",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "123.0.1",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-15T22:34:08.280Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "f96b648a0ba6eab9",
+      "name": "Click - button.filter-day_of_week",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 128587
+      }
+    },
+    "session": {
+      "id": "eb5cf46780bacd64"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "day_of_week",
+      "filter_value": "Friday",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "123.0.1",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-16T00:40:38.818Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "b5b453ca3d42993c",
+      "name": "Click - button.filter-customer_gender",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 183035
+      }
+    },
+    "session": {
+      "id": "309d258c27a0c3d7"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "customer_gender",
+      "filter_value": "FEMALE",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.100",
+      "os": {
+        "name": "Android"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-16T04:17:39.648Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "8c61165495da75c1",
+      "name": "Click - button.filter-customer_gender",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 473373
+      }
+    },
+    "session": {
+      "id": "37bb3eec4bf50b52"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "customer_gender",
+      "filter_value": "FEMALE",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Safari",
+      "version": "17.3",
+      "os": {
+        "name": "iOS"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-16T04:47:40.995Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "177d6e7e07d924ce",
+      "name": "Click - button.filter-customer_gender",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 491177
+      }
+    },
+    "session": {
+      "id": "7a0ecfea958ca9ba"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "customer_gender",
+      "filter_value": "MALE",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "124.0",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-16T07:40:43.943Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "ff574e2b4991ab9b",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 219268
+      }
+    },
+    "session": {
+      "id": "1165e21098543881"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Tigress Enterprises",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.94",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-16T08:49:50.874Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "570210496a39aaa6",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 366200
+      }
+    },
+    "session": {
+      "id": "7c967f79b7e99aca"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Men's Accessories",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.112",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-16T12:31:04.590Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "afbb411aa1235a8c",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 128106
+      }
+    },
+    "session": {
+      "id": "b253d2186c4a37ea"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Men's Clothing",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "121.0.6167.185",
+      "os": {
+        "name": "Linux"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-16T13:14:11.823Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "b227462cf53d4330",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 371559
+      }
+    },
+    "session": {
+      "id": "504867babf7b539b"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Women's Shoes",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.112",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-16T13:42:37.578Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "50fd9d3f85d51695",
+      "name": "Click - button.filter-customer_gender",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 236716
+      }
+    },
+    "session": {
+      "id": "c88a618efed4057d"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "customer_gender",
+      "filter_value": "MALE",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Safari",
+      "version": "17.3.1",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-16T14:04:09.772Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "39c1e262f76c8ede",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 454588
+      }
+    },
+    "session": {
+      "id": "1165e21098543881"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Men's Accessories",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Safari",
+      "version": "17.3",
+      "os": {
+        "name": "iOS"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-16T14:44:19.716Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "f1533ae8670acc5c",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 242735
+      }
+    },
+    "session": {
+      "id": "7a0ecfea958ca9ba"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Women's Clothing",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.100",
+      "os": {
+        "name": "Android"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-16T16:41:21.012Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "6b88f83dd97dc9cd",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 357006
+      }
+    },
+    "session": {
+      "id": "490617f2747b6dba"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Women's Clothing",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Safari",
+      "version": "17.3",
+      "os": {
+        "name": "iOS"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-16T18:44:53.642Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "1a16342c3e2b6091",
+      "name": "Click - button.filter-price_range",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 465529
+      }
+    },
+    "session": {
+      "id": "dca02eecacdabacc"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "price_range",
+      "filter_value": "25-50",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "123.0.1",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-16T20:27:08.887Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "2e85cb217631de9d",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 126363
+      }
+    },
+    "session": {
+      "id": "7c967f79b7e99aca"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Men's Clothing",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Safari",
+      "version": "17.3",
+      "os": {
+        "name": "iOS"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-16T20:52:29.931Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "4d5c55c7b379cb1e",
+      "name": "Click - button.filter-customer_gender",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 440388
+      }
+    },
+    "session": {
+      "id": "0f9aea4b8acd4e10"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "customer_gender",
+      "filter_value": "MALE",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.94",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-16T23:04:30.459Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "5cae9610c72c1fe3",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 369084
+      }
+    },
+    "session": {
+      "id": "87f7e1fbda4bd9ca"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Men's Accessories",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.94",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-16T23:47:23.831Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "8e6e5003214f3f12",
+      "name": "Click - button.filter-price_range",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 131447
+      }
+    },
+    "session": {
+      "id": "87f7e1fbda4bd9ca"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "price_range",
+      "filter_value": "25-50",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.100",
+      "os": {
+        "name": "Android"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-17T01:02:19.504Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "18e193311dba1267",
+      "name": "Click - button.filter-customer_gender",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 223102
+      }
+    },
+    "session": {
+      "id": "eb5cf46780bacd64"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "customer_gender",
+      "filter_value": "MALE",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "121.0.6167.185",
+      "os": {
+        "name": "Linux"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-17T02:28:22.601Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "a3917c994c955f6a",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 322460
+      }
+    },
+    "session": {
+      "id": "118a9d292f923996"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Oceanavigations",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "123.0.1",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-17T06:08:50.552Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "f8b38a8be05fb8bc",
+      "name": "Click - button.filter-price_range",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 291814
+      }
+    },
+    "session": {
+      "id": "7a0ecfea958ca9ba"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "price_range",
+      "filter_value": "50-75",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.100",
+      "os": {
+        "name": "Android"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-17T06:13:47.495Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "b97e670346c8adfe",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 409113
+      }
+    },
+    "session": {
+      "id": "dca02eecacdabacc"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Women's Clothing",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.100",
+      "os": {
+        "name": "Android"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-17T06:26:42.962Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "ad64b56c610faa3f",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 492237
+      }
+    },
+    "session": {
+      "id": "bb026576f512c4c3"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Women's Clothing",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "124.0",
+      "os": {
+        "name": "Linux"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-17T08:18:38.215Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "57c700aab7b56ea7",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 206743
+      }
+    },
+    "session": {
+      "id": "d9f195d014822f53"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Men's Accessories",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "123.0.1",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-17T11:56:04.900Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "5e9953d23e896c64",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 249415
+      }
+    },
+    "session": {
+      "id": "bb026576f512c4c3"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Elitelligence",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Edge",
+      "version": "122.0.2365.80",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-17T13:41:06.853Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "9d9b62317d45d8ef",
+      "name": "Click - button.filter-day_of_week",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 313970
+      }
+    },
+    "session": {
+      "id": "7c967f79b7e99aca"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "day_of_week",
+      "filter_value": "Friday",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.112",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-17T15:59:45.298Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "b495db4e82456fb4",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 243353
+      }
+    },
+    "session": {
+      "id": "0f9aea4b8acd4e10"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Oceanavigations",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Edge",
+      "version": "122.0.2365.80",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-17T19:38:47.735Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "c71d5e601d5206ab",
+      "name": "Click - button.filter-customer_gender",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 185860
+      }
+    },
+    "session": {
+      "id": "309d258c27a0c3d7"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "customer_gender",
+      "filter_value": "FEMALE",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.94",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-17T20:06:57.642Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "0a17991ea5769411",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 261969
+      }
+    },
+    "session": {
+      "id": "504867babf7b539b"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Microlutions",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.112",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-17T20:55:48.502Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "df6a8f931a432f0a",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 106430
+      }
+    },
+    "session": {
+      "id": "87f7e1fbda4bd9ca"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Tigress Enterprises",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "123.0.1",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-18T08:21:20.914Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "14a0bccb8a476a87",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 172547
+      }
+    },
+    "session": {
+      "id": "b253d2186c4a37ea"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Men's Clothing",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "124.0",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-18T08:25:08.687Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "4ccc9bc2a53f8a28",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 339717
+      }
+    },
+    "session": {
+      "id": "37bb3eec4bf50b52"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Men's Accessories",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.94",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-18T08:42:05.160Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "2c7f0b793d67cde9",
+      "name": "Click - button.filter-region",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 389402
+      }
+    },
+    "session": {
+      "id": "c8fe3ccdc8b8d9c6"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "region",
+      "filter_value": "DE",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "121.0.6167.185",
+      "os": {
+        "name": "Linux"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-18T12:07:56.583Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "94340a033f07f814",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 411699
+      }
+    },
+    "session": {
+      "id": "ed3049cf43e458fc"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Women's Accessories",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "124.0",
+      "os": {
+        "name": "Linux"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-18T12:21:17.885Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "f7860b5011c58ef0",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 246341
+      }
+    },
+    "session": {
+      "id": "0ef8c2d6f7fd5646"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Men's Clothing",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.100",
+      "os": {
+        "name": "Android"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-18T12:44:15.313Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "94e0d3baa9f948b2",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 293472
+      }
+    },
+    "session": {
+      "id": "0cd620c20ea2622b"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Low Tide Media",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.100",
+      "os": {
+        "name": "Android"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-18T13:07:34.230Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "26242b40a5cb63a2",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 239267
+      }
+    },
+    "session": {
+      "id": "b253d2186c4a37ea"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Oceanavigations",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.94",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-18T14:22:19.840Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "df0f06cbcb9bc326",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 219325
+      }
+    },
+    "session": {
+      "id": "a97065e18e46d534"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Men's Clothing",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.112",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-18T15:01:39.905Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "8fb864e4f1738856",
+      "name": "Click - button.filter-customer_gender",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 271969
+      }
+    },
+    "session": {
+      "id": "0e8fa8e0284d82e5"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "customer_gender",
+      "filter_value": "FEMALE",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "124.0",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-18T16:26:36.698Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "2e183554cae28e66",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 189120
+      }
+    },
+    "session": {
+      "id": "bb026576f512c4c3"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Tigress Enterprises",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.94",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-18T20:40:38.994Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "0cf2b69b0577aea9",
+      "name": "Click - button.filter-price_range",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 274854
+      }
+    },
+    "session": {
+      "id": "a97065e18e46d534"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "price_range",
+      "filter_value": "75-100",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "121.0.6167.185",
+      "os": {
+        "name": "Linux"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-18T22:30:41.728Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "72bb912d7da67785",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 109040
+      }
+    },
+    "session": {
+      "id": "c8fe3ccdc8b8d9c6"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Men's Clothing",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "123.0.1",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-19T00:05:14.984Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "d6016237ac9ed156",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 401569
+      }
+    },
+    "session": {
+      "id": "87f7e1fbda4bd9ca"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Men's Shoes",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.112",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-19T01:00:21.789Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "a319dcb4217d65a0",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 237340
+      }
+    },
+    "session": {
+      "id": "bb026576f512c4c3"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Pyramidustries",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Edge",
+      "version": "122.0.2365.80",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-19T02:30:01.767Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "0d557b618a175dfe",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 283480
+      }
+    },
+    "session": {
+      "id": "a97065e18e46d534"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Women's Clothing",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.94",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-19T05:07:42.887Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "21bddb4106998731",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 107791
+      }
+    },
+    "session": {
+      "id": "0ef8c2d6f7fd5646"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Elitelligence",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "124.0",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-19T05:16:58.844Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "7b5a611af1b64afe",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 254739
+      }
+    },
+    "session": {
+      "id": "1165e21098543881"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Men's Shoes",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Safari",
+      "version": "17.3.1",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-19T05:37:27.650Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "7de1bdfed0725b5c",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 147837
+      }
+    },
+    "session": {
+      "id": "0cd620c20ea2622b"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Men's Clothing",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Safari",
+      "version": "17.3.1",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-19T05:50:44.110Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "df46529061ee411a",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 120302
+      }
+    },
+    "session": {
+      "id": "0cd620c20ea2622b"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Oceanavigations",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "124.0",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-19T07:38:51.360Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "a2f963a33810ae66",
+      "name": "Click - button.filter-customer_gender",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 199683
+      }
+    },
+    "session": {
+      "id": "0e8fa8e0284d82e5"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "customer_gender",
+      "filter_value": "MALE",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "123.0.1",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-19T08:14:07.738Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "50c7c006314d3441",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 162681
+      }
+    },
+    "session": {
+      "id": "1165e21098543881"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Low Tide Media",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.100",
+      "os": {
+        "name": "Android"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-19T10:07:49.413Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "83bc9478dd6ac7b8",
+      "name": "Click - button.filter-price_range",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 100603
+      }
+    },
+    "session": {
+      "id": "d9f195d014822f53"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "price_range",
+      "filter_value": "25-50",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.100",
+      "os": {
+        "name": "Android"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-19T10:22:00.185Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "24ac2130deaf528d",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 396915
+      }
+    },
+    "session": {
+      "id": "d9f195d014822f53"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Tigress Enterprises",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Safari",
+      "version": "17.3",
+      "os": {
+        "name": "iOS"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-19T10:54:15.850Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "162f8a24ef43613c",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 246238
+      }
+    },
+    "session": {
+      "id": "504867babf7b539b"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Women's Shoes",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "124.0",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-19T13:31:01.398Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "ab3b4d37560c95ee",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 456065
+      }
+    },
+    "session": {
+      "id": "bc594585944528c0"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Men's Accessories",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "121.0.6167.185",
+      "os": {
+        "name": "Linux"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-19T14:42:27.497Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "7129cec79b69554d",
+      "name": "Click - button.filter-day_of_week",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 317151
+      }
+    },
+    "session": {
+      "id": "7c967f79b7e99aca"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "day_of_week",
+      "filter_value": "Thursday",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "124.0",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-19T16:19:42.418Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "6703b6365380b904",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 465538
+      }
+    },
+    "session": {
+      "id": "309d258c27a0c3d7"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Pyramidustries",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.100",
+      "os": {
+        "name": "Android"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-19T16:31:40.244Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "709b7d97464c04af",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 140623
+      }
+    },
+    "session": {
+      "id": "118a9d292f923996"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Women's Accessories",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "123.0.1",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-19T18:02:48.774Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "7872bdeb2cd94cbb",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 372086
+      }
+    },
+    "session": {
+      "id": "82010c62f5f59b22"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Gnomehouse",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Edge",
+      "version": "122.0.2365.80",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-19T19:51:58.551Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "7bc67e1fc64ee6e3",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 343727
+      }
+    },
+    "session": {
+      "id": "0f9aea4b8acd4e10"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Pyramidustries",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "124.0",
+      "os": {
+        "name": "Linux"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-19T21:06:56.137Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "1d8cbbac43b409ef",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 156117
+      }
+    },
+    "session": {
+      "id": "1165e21098543881"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Microlutions",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.100",
+      "os": {
+        "name": "Android"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-19T21:25:52.778Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "0964fbbf8cd321b0",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 338459
+      }
+    },
+    "session": {
+      "id": "c8fe3ccdc8b8d9c6"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Women's Shoes",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Safari",
+      "version": "17.3.1",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-19T22:55:29.072Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "3bc1a987aff8754d",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 238702
+      }
+    },
+    "session": {
+      "id": "82010c62f5f59b22"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Women's Shoes",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "124.0",
+      "os": {
+        "name": "Linux"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-19T23:19:53.601Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "ffb8102d9475dbc9",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 445999
+      }
+    },
+    "session": {
+      "id": "0cd620c20ea2622b"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Men's Accessories",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "121.0.6167.185",
+      "os": {
+        "name": "Linux"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-20T02:52:48.240Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "4f77a665ac3c5640",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 217776
+      }
+    },
+    "session": {
+      "id": "c88a618efed4057d"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Men's Accessories",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "121.0.6167.185",
+      "os": {
+        "name": "Linux"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-20T04:43:59.485Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "175a81ec112fa612",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 144755
+      }
+    },
+    "session": {
+      "id": "c8fe3ccdc8b8d9c6"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Women's Accessories",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Safari",
+      "version": "17.3",
+      "os": {
+        "name": "iOS"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-20T04:50:57.610Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "46fb7bf300b9d4a3",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 175858
+      }
+    },
+    "session": {
+      "id": "b253d2186c4a37ea"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Women's Clothing",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.100",
+      "os": {
+        "name": "Android"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-20T06:28:28.973Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "dafec8a93c71e0be",
+      "name": "Click - button.filter-price_range",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 290151
+      }
+    },
+    "session": {
+      "id": "490617f2747b6dba"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "price_range",
+      "filter_value": "50-75",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Safari",
+      "version": "17.3.1",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-20T06:29:20.345Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "e1301617c2dff335",
+      "name": "Click - button.filter-customer_gender",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 298771
+      }
+    },
+    "session": {
+      "id": "7c967f79b7e99aca"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "customer_gender",
+      "filter_value": "MALE",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Safari",
+      "version": "17.3",
+      "os": {
+        "name": "iOS"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-20T06:44:15.585Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "3bcabf85620a60ac",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 315364
+      }
+    },
+    "session": {
+      "id": "ed3049cf43e458fc"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Pyramidustries",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Safari",
+      "version": "17.3.1",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-20T13:04:42.942Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "9f871ce75487fd4f",
+      "name": "Click - button.filter-day_of_week",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 264582
+      }
+    },
+    "session": {
+      "id": "d9f195d014822f53"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "day_of_week",
+      "filter_value": "Saturday",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.94",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-20T18:18:44.302Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "fa5a91ca059dd55d",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 445101
+      }
+    },
+    "session": {
+      "id": "bc594585944528c0"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Women's Clothing",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "123.0.1",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-20T20:57:53.470Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "272a6d8eb5122df8",
+      "name": "Click - button.filter-price_range",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 328320
+      }
+    },
+    "session": {
+      "id": "bb026576f512c4c3"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "price_range",
+      "filter_value": "50-75",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.100",
+      "os": {
+        "name": "Android"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-20T21:47:43.268Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "618ae30595a5bafa",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 434783
+      }
+    },
+    "session": {
+      "id": "0ef8c2d6f7fd5646"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Tigress Enterprises",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.94",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-21T03:48:40.720Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "19bad7aedf615a5c",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 332615
+      }
+    },
+    "session": {
+      "id": "bb026576f512c4c3"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Women's Accessories",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "123.0.1",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-21T09:36:39.061Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "f5c9b0479c10c572",
+      "name": "Click - button.filter-region",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 488019
+      }
+    },
+    "session": {
+      "id": "490617f2747b6dba"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "region",
+      "filter_value": "FR",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "124.0",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-21T10:20:42.107Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "292bd156db946570",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 272912
+      }
+    },
+    "session": {
+      "id": "0f9aea4b8acd4e10"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Men's Clothing",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Edge",
+      "version": "122.0.2365.80",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-21T10:40:45.908Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "7cea2045c268283e",
+      "name": "Click - button.filter-day_of_week",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 383648
+      }
+    },
+    "session": {
+      "id": "ed3049cf43e458fc"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "day_of_week",
+      "filter_value": "Thursday",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "124.0",
+      "os": {
+        "name": "Linux"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-21T13:29:21.161Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "4fc777685ebbcca5",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 478324
+      }
+    },
+    "session": {
+      "id": "37bb3eec4bf50b52"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Men's Accessories",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "124.0",
+      "os": {
+        "name": "Linux"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-21T14:23:42.972Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "b24cc64fbe3e6e57",
+      "name": "Click - button.filter-price_range",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 383216
+      }
+    },
+    "session": {
+      "id": "0f9aea4b8acd4e10"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "price_range",
+      "filter_value": "100-200",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "124.0",
+      "os": {
+        "name": "Linux"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-21T19:47:09.947Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "3c9ad14cee0caeb5",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 185197
+      }
+    },
+    "session": {
+      "id": "bb026576f512c4c3"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Women's Accessories",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Safari",
+      "version": "17.3",
+      "os": {
+        "name": "iOS"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-21T21:53:34.339Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "0710d430f071d879",
+      "name": "Click - button.filter-price_range",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 160472
+      }
+    },
+    "session": {
+      "id": "7c967f79b7e99aca"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "price_range",
+      "filter_value": "75-100",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "121.0.6167.185",
+      "os": {
+        "name": "Linux"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-21T22:09:45.219Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "6a34c85410714d51",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 313699
+      }
+    },
+    "session": {
+      "id": "37bb3eec4bf50b52"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Women's Accessories",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.100",
+      "os": {
+        "name": "Android"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-22T01:08:32.988Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "54fd9ad39716108e",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 152619
+      }
+    },
+    "session": {
+      "id": "504867babf7b539b"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Tigress Enterprises",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.94",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-22T04:39:34.027Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "64de82e6e82c7d7b",
+      "name": "Click - button.filter-day_of_week",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 410322
+      }
+    },
+    "session": {
+      "id": "87f7e1fbda4bd9ca"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "day_of_week",
+      "filter_value": "Thursday",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.112",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-22T06:22:51.264Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "4797b2c957207246",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 412556
+      }
+    },
+    "session": {
+      "id": "118a9d292f923996"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Oceanavigations",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "123.0.1",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-22T07:29:35.148Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "30cbd7556232b17a",
+      "name": "Click - button.filter-price_range",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 414246
+      }
+    },
+    "session": {
+      "id": "7a0ecfea958ca9ba"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "price_range",
+      "filter_value": "25-50",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "121.0.6167.185",
+      "os": {
+        "name": "Linux"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-22T07:54:06.358Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "8e676a01d86a6460",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 292707
+      }
+    },
+    "session": {
+      "id": "490617f2747b6dba"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Elitelligence",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "123.0.1",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-22T08:21:39.709Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "a65bb1f265c17795",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 142108
+      }
+    },
+    "session": {
+      "id": "37bb3eec4bf50b52"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Oceanavigations",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.100",
+      "os": {
+        "name": "Android"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-22T09:12:24.873Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "1b4da0fe7bb38605",
+      "name": "Click - button.filter-price_range",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 224364
+      }
+    },
+    "session": {
+      "id": "bc594585944528c0"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "price_range",
+      "filter_value": "0-25",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "124.0",
+      "os": {
+        "name": "Linux"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-22T12:26:46.097Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "6d4067f450032b35",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 263852
+      }
+    },
+    "session": {
+      "id": "d9f195d014822f53"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Oceanavigations",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "123.0.1",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-22T13:03:12.530Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "9f64eeed5c9d927d",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 496594
+      }
+    },
+    "session": {
+      "id": "0cd620c20ea2622b"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Women's Clothing",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Edge",
+      "version": "122.0.2365.80",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-22T13:03:13.852Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "63b4c08b6b8e869f",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 406225
+      }
+    },
+    "session": {
+      "id": "118a9d292f923996"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Microlutions",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.112",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-22T14:05:38.040Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "6e996e3ee3b137fc",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 485107
+      }
+    },
+    "session": {
+      "id": "37bb3eec4bf50b52"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Men's Shoes",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "124.0",
+      "os": {
+        "name": "Linux"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-22T15:28:21.188Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "0d270659f72ada9b",
+      "name": "Click - button.filter-price_range",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 232371
+      }
+    },
+    "session": {
+      "id": "0cd620c20ea2622b"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "price_range",
+      "filter_value": "50-75",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.94",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-22T16:14:39.044Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "c8819065ba2c98ce",
+      "name": "Click - button.filter-customer_gender",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 445454
+      }
+    },
+    "session": {
+      "id": "7a0ecfea958ca9ba"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "customer_gender",
+      "filter_value": "MALE",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "123.0.1",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-22T17:30:22.340Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "c34b9fbb8d4a75b8",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 384913
+      }
+    },
+    "session": {
+      "id": "bc594585944528c0"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Elitelligence",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Edge",
+      "version": "122.0.2365.80",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-22T18:39:42.388Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "0758e201561e16d1",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 359158
+      }
+    },
+    "session": {
+      "id": "37bb3eec4bf50b52"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Men's Clothing",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "121.0.6167.185",
+      "os": {
+        "name": "Linux"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-22T20:01:03.490Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "66d06371d8e88ebb",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 323490
+      }
+    },
+    "session": {
+      "id": "d9f195d014822f53"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Low Tide Media",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.94",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-22T20:16:29.261Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "0267deb3aab612c9",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 343926
+      }
+    },
+    "session": {
+      "id": "309d258c27a0c3d7"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Women's Accessories",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.100",
+      "os": {
+        "name": "Android"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-22T21:07:36.970Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "770c779837cc863b",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 466721
+      }
+    },
+    "session": {
+      "id": "7c967f79b7e99aca"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Women's Accessories",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Safari",
+      "version": "17.3.1",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-22T22:58:28.075Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "14aeaf5ce63658c9",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 268879
+      }
+    },
+    "session": {
+      "id": "0e8fa8e0284d82e5"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Women's Accessories",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "121.0.6167.185",
+      "os": {
+        "name": "Linux"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-22T22:58:51.390Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "fd08b32c62d60e93",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 447964
+      }
+    },
+    "session": {
+      "id": "82010c62f5f59b22"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Low Tide Media",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "121.0.6167.185",
+      "os": {
+        "name": "Linux"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-22T23:10:42.086Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "83f4a9a948a639d0",
+      "name": "Click - button.filter-price_range",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 448050
+      }
+    },
+    "session": {
+      "id": "82010c62f5f59b22"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "price_range",
+      "filter_value": "0-25",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "124.0",
+      "os": {
+        "name": "Linux"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-23T00:33:12.087Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "b856d0353dc98290",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 313085
+      }
+    },
+    "session": {
+      "id": "0cd620c20ea2622b"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Gnomehouse",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.100",
+      "os": {
+        "name": "Android"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-23T07:58:54.124Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "222282e174daaebf",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 343606
+      }
+    },
+    "session": {
+      "id": "d9f195d014822f53"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Tigress Enterprises",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.100",
+      "os": {
+        "name": "Android"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-23T10:42:07.420Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "dfa4bb9f5a856750",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 448830
+      }
+    },
+    "session": {
+      "id": "dca02eecacdabacc"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Women's Shoes",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Safari",
+      "version": "17.3",
+      "os": {
+        "name": "iOS"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-23T11:05:50.404Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "43b38eb403902c5d",
+      "name": "Click - button.filter-region",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 381318
+      }
+    },
+    "session": {
+      "id": "490617f2747b6dba"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "region",
+      "filter_value": "JP",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Edge",
+      "version": "122.0.2365.80",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-23T11:27:47.563Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "5a10412954aebd1b",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 468498
+      }
+    },
+    "session": {
+      "id": "504867babf7b539b"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Men's Shoes",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "123.0.1",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-23T14:00:46.147Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "def5768968f45bce",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 443293
+      }
+    },
+    "session": {
+      "id": "b253d2186c4a37ea"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Men's Clothing",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.94",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-23T14:57:10.761Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "79844388dc8aee30",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 335966
+      }
+    },
+    "session": {
+      "id": "7c967f79b7e99aca"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Pyramidustries",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "124.0",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-23T15:16:57.929Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "0d01280fd89a40c0",
+      "name": "Click - button.filter-price_range",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 148390
+      }
+    },
+    "session": {
+      "id": "82010c62f5f59b22"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "price_range",
+      "filter_value": "50-75",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Safari",
+      "version": "17.3",
+      "os": {
+        "name": "iOS"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-23T19:20:48.912Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "9cd6c852714c7df4",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 477106
+      }
+    },
+    "session": {
+      "id": "7a0ecfea958ca9ba"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Tigress Enterprises",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Safari",
+      "version": "17.3",
+      "os": {
+        "name": "iOS"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-23T20:22:03.407Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "30974b2b46a02a9b",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 164046
+      }
+    },
+    "session": {
+      "id": "504867babf7b539b"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Gnomehouse",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.94",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-23T22:19:39.826Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "8768a84fa76afde6",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 104101
+      }
+    },
+    "session": {
+      "id": "d9f195d014822f53"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Men's Clothing",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.100",
+      "os": {
+        "name": "Android"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-23T22:27:35.009Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "13432e611ca3c448",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 462293
+      }
+    },
+    "session": {
+      "id": "b253d2186c4a37ea"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Men's Shoes",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.100",
+      "os": {
+        "name": "Android"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-23T23:47:34.819Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "e5d6f6e69a6ec2f5",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 215625
+      }
+    },
+    "session": {
+      "id": "0cd620c20ea2622b"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Pyramidustries",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "124.0",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-23T23:55:13.440Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "e359eee173991a47",
+      "name": "Click - button.filter-customer_gender",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 219796
+      }
+    },
+    "session": {
+      "id": "0f9aea4b8acd4e10"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "customer_gender",
+      "filter_value": "FEMALE",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Safari",
+      "version": "17.3.1",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-24T00:59:19.589Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "e87466d7ad66a1bd",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 296768
+      }
+    },
+    "session": {
+      "id": "bc594585944528c0"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Tigress Enterprises",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "124.0",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-24T02:56:03.159Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "c122b5b3284c03d2",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 423925
+      }
+    },
+    "session": {
+      "id": "ed3049cf43e458fc"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Men's Clothing",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.94",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-24T03:50:36.801Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "58e258880a8381be",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 379311
+      }
+    },
+    "session": {
+      "id": "0f9aea4b8acd4e10"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Men's Clothing",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Safari",
+      "version": "17.3.1",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-24T06:04:53.783Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "350843f08de08fc2",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 407433
+      }
+    },
+    "session": {
+      "id": "c88a618efed4057d"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Elitelligence",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "124.0",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-24T06:45:44.393Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "664fa6637e8f8095",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 227918
+      }
+    },
+    "session": {
+      "id": "b253d2186c4a37ea"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Low Tide Media",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.112",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-24T07:49:33.389Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "e893be3d7354ea6f",
+      "name": "Click - button.filter-price_range",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 332113
+      }
+    },
+    "session": {
+      "id": "309d258c27a0c3d7"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "price_range",
+      "filter_value": "25-50",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "124.0",
+      "os": {
+        "name": "Linux"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-24T07:51:27.865Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "f97be2dd8f9b72ae",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 425962
+      }
+    },
+    "session": {
+      "id": "0e8fa8e0284d82e5"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Women's Accessories",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.100",
+      "os": {
+        "name": "Android"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-24T08:02:06.610Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "587ef3446f3f920c",
+      "name": "Click - button.filter-price_range",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 481967
+      }
+    },
+    "session": {
+      "id": "37bb3eec4bf50b52"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "price_range",
+      "filter_value": "25-50",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Safari",
+      "version": "17.3",
+      "os": {
+        "name": "iOS"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-24T09:05:15.121Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "c3b290d08edddfcd",
+      "name": "Click - button.filter-price_range",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 318195
+      }
+    },
+    "session": {
+      "id": "0e8fa8e0284d82e5"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "price_range",
+      "filter_value": "75-100",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "124.0",
+      "os": {
+        "name": "Linux"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-24T09:06:53.198Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "3a3c563e4bd6cee6",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 289205
+      }
+    },
+    "session": {
+      "id": "bb026576f512c4c3"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Women's Shoes",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "123.0.1",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-24T09:25:35.853Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "4dcabfb7001a9a8b",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 250425
+      }
+    },
+    "session": {
+      "id": "c88a618efed4057d"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Pyramidustries",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Safari",
+      "version": "17.3",
+      "os": {
+        "name": "iOS"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-24T10:01:11.271Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "20733f6d0d6a05b3",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 488873
+      }
+    },
+    "session": {
+      "id": "0f9aea4b8acd4e10"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Women's Shoes",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.100",
+      "os": {
+        "name": "Android"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-24T11:46:08.092Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "4b8c5bdce8dd5e5a",
+      "name": "Click - button.filter-price_range",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 271294
+      }
+    },
+    "session": {
+      "id": "1165e21098543881"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "price_range",
+      "filter_value": "100-200",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Safari",
+      "version": "17.3",
+      "os": {
+        "name": "iOS"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-24T12:30:00.965Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "4c71e0fe5a0cdd7c",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 495037
+      }
+    },
+    "session": {
+      "id": "bc594585944528c0"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Microlutions",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Safari",
+      "version": "17.3",
+      "os": {
+        "name": "iOS"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-24T12:39:43.246Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "e9af299d7f671eec",
+      "name": "Click - button.filter-price_range",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 405742
+      }
+    },
+    "session": {
+      "id": "b253d2186c4a37ea"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "price_range",
+      "filter_value": "50-75",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Firefox",
+      "version": "124.0",
+      "os": {
+        "name": "Windows"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-24T16:07:24.921Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "30a900ad939b462d",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 233547
+      }
+    },
+    "session": {
+      "id": "ed3049cf43e458fc"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Low Tide Media",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Safari",
+      "version": "17.3",
+      "os": {
+        "name": "iOS"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-24T16:18:29.517Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "6e218b099afd4015",
+      "name": "Click - button.filter-category",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 151998
+      }
+    },
+    "session": {
+      "id": "118a9d292f923996"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "category",
+      "filter_value": "Men's Clothing",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.94",
+      "os": {
+        "name": "Mac OS X"
+      }
+    }
+  },
+  {
+    "@timestamp": "2026-03-24T19:41:20.476Z",
+    "data_stream": {
+      "type": "traces",
+      "dataset": "apm",
+      "namespace": "production"
+    },
+    "processor": {
+      "name": "transaction",
+      "event": "transaction"
+    },
+    "agent": {
+      "name": "rum-js",
+      "version": "5.16.1"
+    },
+    "service": {
+      "name": "ecommerce-search-ui",
+      "version": "1.0.0",
+      "environment": "production"
+    },
+    "transaction": {
+      "id": "713162697118e364",
+      "name": "Click - button.filter-manufacturer",
+      "type": "user-interaction",
+      "result": "Success",
+      "duration": {
+        "us": 454223
+      }
+    },
+    "session": {
+      "id": "c88a618efed4057d"
+    },
+    "url": {
+      "full": "https://shop.example.com/search",
+      "path": "/search"
+    },
+    "labels": {
+      "filter_name": "manufacturer",
+      "filter_value": "Oceanavigations",
+      "interaction_type": "click",
+      "component": "SearchFilters"
+    },
+    "user_agent": {
+      "name": "Chrome",
+      "version": "122.0.6261.100",
+      "os": {
+        "name": "Android"
+      }
+    }
+  }
+]
